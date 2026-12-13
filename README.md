@@ -1,4 +1,4 @@
-# CMPE 255 Short Story: Generalization of Graph Anomaly Detection
+﻿# CMPE 255 Short Story: Generalization of Graph Anomaly Detection
 
 **Student:** Ameya Mathew · **Course:** CMPE 255 Data Mining, San José State University · **Term:** Fall 2026
 
@@ -8,7 +8,7 @@
 
 | Deliverable | Link |
 |---|---|
-| Medium article | `MEDIUM_URL` |
+| Medium article | [One Detector for Every Graph? How Graph Anomaly Detection Is Learning to Generalize](https://medium.com/@ameya.mathew/one-detector-for-every-graph-how-graph-anomaly-detection-is-learning-to-generalize-011df8453ca4) |
 | Slides on SlideShare | `SLIDESHARE_URL` |
 | Video (10–15 min) | [`video/short_story_presentation.mp4`](video/short_story_presentation.mp4) |
 | Slides (PDF) | [`slides/GAD_Generalization_Short_Story.pdf`](slides/GAD_Generalization_Short_Story.pdf) |
