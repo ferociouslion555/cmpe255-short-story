@@ -10,7 +10,7 @@
 |---|---|
 | Medium article | [One Detector for Every Graph? How Graph Anomaly Detection Is Learning to Generalize](https://medium.com/@ameya.mathew/one-detector-for-every-graph-how-graph-anomaly-detection-is-learning-to-generalize-011df8453ca4) |
 | Slides on SlideShare | `SLIDESHARE_URL` |
-| Video (10–15 min) | [`video/short_story_presentation.mp4`](video/short_story_presentation.mp4) |
+| Video (10–15 min) | [YouTube](https://www.youtube.com/watch?v=Szet92wYV-c) · [`video/short_story_presentation.mp4`](video/short_story_presentation.mp4) |
 | Slides (PDF) | [`slides/GAD_Generalization_Short_Story.pdf`](slides/GAD_Generalization_Short_Story.pdf) |
 | Slides (PPTX) | [`slides/GAD_Generalization_Short_Story.pptx`](slides/GAD_Generalization_Short_Story.pptx) |
 | Article source (Markdown) | [`article/medium_article.md`](article/medium_article.md) |
