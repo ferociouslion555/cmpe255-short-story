@@ -74,7 +74,7 @@ cmpe255-short-story/
 ├── README.md                  # This file
 ├── article/
 │   └── medium_article.md      # Full article (source of the Medium post)
-├── figures/                   # Ten original figures used in the article and slides
+├── figures/                   # Ten original figures; figures/tables/ holds table images for Medium
 ├── slides/
 │   ├── GAD_Generalization_Short_Story.pptx
 │   └── GAD_Generalization_Short_Story.pdf
@@ -90,6 +90,7 @@ cmpe255-short-story/
 ```bash
 pip install matplotlib numpy
 python code/make_figures.py figures
+python code/make_tables.py figures/tables
 ```
 
 All figures were created by the author. Charts plot numbers reported in the cited papers.
